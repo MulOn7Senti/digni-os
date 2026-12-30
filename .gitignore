@@ -1,0 +1,38 @@
+# PRIVATE: flash dumps hold the IMEI, contacts and messages. Never commit these.
+dumps/
+sdcard-backup/
+sdcard-backup.errors
+*.bin
+*.part
+*.dump
+*.img
+
+# Downloaded by setup.sh
+mediatek_flash/
+vendor/
+
+# Other people's files and media
+doomdata/
+testapp/
+*.wad
+*.vxp
+*.dgv
+*.jpg
+*.jpeg
+
+# Build results
+build/
+obj/
+*.elf
+*.o
+*.map
+__pycache__/
+*.pyc
+.pytest_cache/
+*-sim
+flashtest/install
+flashtest/writetest
+digni/digni/menu
+ramtest/*test
+ramtest/lightfind
+ramtest/powercheck
